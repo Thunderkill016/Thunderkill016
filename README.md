@@ -1,54 +1,41 @@
 <div align="center">
 
-# MoneyFlow
+# Thunder
 
-**Personal finance for Vietnamese users — a ledger you actually own.**
+**Solo builder from Vietnam — currently building [MoneyFlow](https://mfvn.vercel.app).**
 
-[![Repo](https://img.shields.io/badge/GitHub-moneyflow-181717?style=for-the-badge&logo=github)](https://github.com/Thunderkill016/moneyflow)
-[![Live](https://img.shields.io/badge/Live-mfvn.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mfvn.vercel.app)
+[![Website](https://img.shields.io/badge/MoneyFlow-mfvn.vercel.app-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://mfvn.vercel.app)
 
-![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
+![Next.js](https://img.shields.io/badge/Next.js-16-111827?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20RLS-3ECF8E?logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-deployed-000?logo=vercel)
+![PostgreSQL](https://img.shields.io/badge/Neon-Postgres%20%2B%20RLS-00E599?logo=postgresql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-Mobile-02569B?logo=flutter&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-Production-000000?logo=vercel)
 
 </div>
 
 ---
 
-Hi, I'm **Thunder** — a solo vibe-coder from Vietnam. I ship real products by directing coding agents: I design the system, set the invariants, review the diffs — agents write the code. Every repo carries an `AGENTS.md` so the next session picks up cold.
+### Current Product: MoneyFlow
 
-Current build: **MoneyFlow**.
+**MoneyFlow** ([mfvn.vercel.app](https://mfvn.vercel.app)) is a personal finance & net-worth web/PWA product designed for Vietnamese users who want a clear, trustworthy ledger without handing over bank passwords or OTPs.
 
-The idea: most finance apps for Vietnamese users are either too complex, too foreign, or lock your data inside their platform. MoneyFlow is the opposite — a boringly trustworthy ledger where every đồng is traceable, exportable, and yours.
+- **Fast manual & import capture** — quick entry, paste/CSV/statement parsing, and voice input
+- **Exact accounting** — integer VND storage, balanced internal transfers, soft-delete & recovery
+- **Accounts, budgets & net worth** — multi-wallet tracking (cash, bank, e-wallet, credit, savings), recurring commitments, savings goals, and periodic reports
+- **Data ownership & privacy** — tenant-isolated PostgreSQL with Row-Level Security, full versioned JSON backup/restore, and 1-click CSV export
+- **Instant demo & offline-ready PWA** — try immediately without signing up, installable on mobile & desktop
 
-### What it does
+---
 
-- **Multiple accounts** — cash, bank, e-wallet, credit, savings
-- **Income / expense / internal transfers** with soft-delete & recovery
-- **Budgets, recurring commitments & savings goals**
-- **Weekly · monthly · yearly reports**
-- **CSV import/export** + full versioned backup
-- **Demo mode** — try instantly, no sign-up
-- **Authenticated mode** — Supabase Auth, tenant-isolated by Postgres RLS
-- Light/dark, responsive
+### Engineering Focus
 
-### How it's built
-
-| Principle | Concretely |
-|---|---|
-| Money is exact | VND stored as integer đồng — never floating point |
-| Transfers aren't income | Equal/opposite movements, excluded from reports |
-| No silent fallbacks | Missing data is shown missing, never guessed |
-| Your data is yours | Row-level security, full export & restore, no lock-in |
-| Demo ≠ real | Two explicit runtime modes, never silently mixed |
-
-### Stack
-
-`Next.js 16` · `TypeScript` · `Supabase (Auth + Postgres RLS)` · `Tailwind` · `Vercel`
+- **Correctness first** — financial invariants enforced in PostgreSQL constraints, RPCs, and deterministic tests
+- **Calm, responsive UI** — accessible light/dark experience built across Web (Next.js) and Mobile (Flutter)
+- **End-to-end ownership** — architecture, automated verification, security hardening, and production operations
 
 ---
 
 <div align="center">
-<sub>Solo + agents · one focused product at a time · everything else is intentionally kept private.</sub>
+<sub>Solo builder · Vietnam · Active commercial projects are kept in private repositories.</sub>
 </div>
